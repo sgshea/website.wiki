@@ -1,2 +1,5 @@
 - [ ] Add picture icon to app bar
+  - https://mui.com/material-ui/react-avatar/
 - [ ] Add popup to projects for more information
+- [ ] Switch technologies list to a better format in order to provide description
+  - https://mui.com/material-ui/react-accordion/
