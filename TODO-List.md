@@ -1,0 +1,2 @@
+- [ ] Add picture icon to app bar
+- [ ] Add popup to projects for more information
